@@ -1,0 +1,9 @@
+{
+  "name": "act-academy",
+  "private": true,
+  "description": "A.C.T Academy · Danh mục lớp học 2027 (act.thaithao.com)",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "check": "node scripts/check.mjs"
+  }
+}
